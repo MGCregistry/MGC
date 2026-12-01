@@ -25,11 +25,15 @@ body { background: transparent; color: #ffffff; margin: 0; padding: 0; overflow-
     z-index: 0;
     pointer-events: none;
     transform-origin: 50% 0%;
-    animation: sweepStage 7s ease-in-out infinite alternate;
+    animation: sweepStage 1.8s ease-in-out infinite alternate;
     background:
         conic-gradient(from 155deg at 25% 0%, transparent 0deg, rgba(0, 240, 255, 0.18) 10deg, transparent 22deg),
         conic-gradient(from 195deg at 75% 0%, transparent 0deg, rgba(255, 0, 127, 0.18) 10deg, transparent 22deg),
         conic-gradient(from 175deg at 50% 0%, transparent 0deg, rgba(255, 215, 0, 0.14) 8deg, transparent 18deg);
+}
+@keyframes sweepStage {
+    0%   { transform: rotate(-12deg) scale(1.05); }
+    100% { transform: rotate(12deg) scale(1.05); }
 }
 
 
@@ -253,7 +257,7 @@ Dynamic Structural Deceleration ➔ Funk ➔ Jazz ➔ Soul</h4>
   <a href="https://mgcmovies.com" style="color: #FFD700; text-decoration: none; font-weight: bold; font-size: 14px; letter-spacing: 0.05em;">mgcmovies.com</a>
 </p>
 </div>
-  <script>
+ <script>
 const lights = document.querySelector('.stage-lights');
 let angle = -12, dir = 0.40;
 function sweepLights() {
