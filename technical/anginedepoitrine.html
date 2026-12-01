@@ -252,5 +252,16 @@ Dynamic Structural Deceleration ➔ Funk ➔ Jazz ➔ Soul</h4>
   <a href="https://mgcmovies.com" style="color: #FFD700; text-decoration: none; font-weight: bold; font-size: 14px; letter-spacing: 0.05em;">mgcmovies.com</a>
 </p>
 </div>
+  <script>
+const lights = document.querySelector('.stage-lights');
+let angle = -8, dir = 0.12;
+function sweepLights() {
+    angle += dir;
+    if (angle > 8 || angle < -8) dir *= -1;
+    lights.style.transform = `translate3d(0,0,0) rotate(${angle}deg) scale(1.05)`;
+    requestAnimationFrame(sweepLights);
+}
+if (lights) sweepLights();
+</script>  
 </body>
 </html>
