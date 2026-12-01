@@ -259,10 +259,10 @@ Dynamic Structural Deceleration ➔ Funk ➔ Jazz ➔ Soul</h4>
 </div>
   <script>
 const lights = document.querySelector('.stage-lights');
-let angle = -8, dir = 0.12;
+let angle = -12, dir = 0.40;
 function sweepLights() {
     angle += dir;
-    if (angle > 8 || angle < -8) dir *= -1;
+    if (angle > 12 || angle < -12) dir *= -1;
     lights.style.transform = `translate3d(0,0,0) rotate(${angle}deg) scale(1.05)`;
     requestAnimationFrame(sweepLights);
 }
