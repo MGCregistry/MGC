@@ -11,7 +11,7 @@
             width: 100%;
             min-height: 100vh;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #F2ECCB 10%, #E0BC00 100%);            
+            background: linear-gradient(135deg, #F2ECCB 15%, #E0BC00 100%);            
             background-attachment: fixed;
         }
 
@@ -37,7 +37,31 @@
             max-width: 900px;
             line-height: 1.4;
         }
-
+           .mgc-coin-pedestal {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 28px auto;
+  }
+  .mgc-coin-holder {
+    width: 128px;
+    height: 128px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #090a0f;
+    border: 3.5px solid #00E5FF;
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45), 0 0 20px rgba(0, 229, 255, 0.50);
+    position: relative;
+  }
+  .mgc-raw-coin {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    filter: sepia(1) hue-rotate(155deg) saturate(3.5) brightness(1.12) contrast(1.22);
+    transform: translate(-1.9px, +1.4px) scale(1.15);
+  }
+        
         .button-station {
             margin: 14px 0;
             width: 100%;
@@ -81,9 +105,14 @@
         <!-- Official Vault Header -->
         <h1 class="vault-header-title">
             💎 THE BRILLIANT UNCIRCULATED VAULT (MS60-MS69) Clean, minimal, near flawless
+      <div class="mgc-coin-pedestal">
+  <div class="mgc-coin-holder">
+    <img src="../images/mintstate.jpg" alt="Certified MGC MINT STATE COIN" class="mgc-raw-coin">
+  </div>
+</div>
         </h1>
 
-        <!-- Local Movie Button: Fluid Width Formula -->
+        
          
 <a href="exmachina.html" class="mgc-btn">🤖 EX MACHINA (2014) — MS-69</a>
 <a href="rush.html" class="mgc-btn">🏁 🏎 RUSH (2013) – MS-69</a>
@@ -92,6 +121,7 @@
 <a href="interstellar.html" class="mgc-btn">🚀 INTERSTELLAR (2014) — MS-67</a>
 <a href="obsession.html" class="mgc-btn">🌀👁 OBSESSION (2026) – MS-66</a>
 <a href="americanmade.html" class="mgc-btn">✈ AMERICAN MADE (2017) – MS-65</a>
+<a href="pressure.html" class="mgc-btn">🗺️  ⛈️ 🌊 ⏳ PRESSURE (2026) – MS-64</a>
 <a href="windriver.html" class="mgc-btn">❄ WIND RIVER (2017) — MS-64</a>
 <a href="casino.html" class="mgc-btn">🎰 💰 CASINO (1995) – MS-63</a>
 <a href="granturismo.html" class="mgc-btn">💎 🎮 GRAN TURISMO (2023) – MS-63</a>
