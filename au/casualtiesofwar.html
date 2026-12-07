@@ -86,14 +86,22 @@ border: 2px solid #A0A0A0;
 border-radius: 4px;
 background-color: #222;
 }
-   .mgc-coin-pedestal + h3 {
-    margin-top: 12px;
-    display: flex;
-    justify-content: center;
-    margin: -2px auto 18px auto; 
-    position: relative;
-    z-index: 2;
-  }
+   .mgc-coin-pedestal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: -2px auto 0 auto;
+  position: relative;
+  z-index: 2;
+}
+.mgc-coin-pedestal img {
+  display: block;
+  margin: 0 auto;
+}
+.mgc-coin-pedestal + h3 {
+  margin-top: -2px;
+}
   .mgc-coin-holder {
     width: 96px;
     height: 96px;
