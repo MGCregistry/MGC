@@ -188,7 +188,33 @@
     border-color: #8a0303;
     box-shadow: 0 0 16px rgba(191, 69, 0, 0.4);
   }
-
+.mgc-coin-pedestal {
+  display: flex;
+  justify-content: center;
+  margin: -4px auto 16px auto;
+  position: relative;
+  z-index: 20;
+}
+.mgc-coin-holder {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #030101;
+  border: 3.5px solid #3D0000;
+  box-shadow: 0 4px 18px rgba(138, 3, 3, 0.65), 0 2px 6px rgba(0, 0, 0, 0.9) !important;
+  position: relative;
+  cursor: pointer;
+}
+.mgc-raw-coin {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  filter: none;
+  transform: translate(-0.8px, +0.02px) scale(1.15);
+}
 
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
   @keyframes glitch {
@@ -214,7 +240,10 @@
   <div class="floor-desc">
     Absolute bottom-of-the-barrel cinematic scrap metal. Total structural corrosion with unreadable narrative details and catastrophic execution.
   </div>
-
+<div class="mgc-coin-pedestal">
+  <div class="mgc-coin-holder" id="po1Coin">
+    <img src="../images-PO/pwear.JPG" alt="OFFICIAL MGC PO-1 BASAL STATE COIN" class="mgc-raw-coin">
+  </div>
   <div class="hazard-bar">💀 ⛓ ⚙ ———————— 🗜 ⛓ 💀</div>
 
   <button class="trigger-btn" id="triggerBtn">[ TEST CONTAINMENT SEAL ]</button>
