@@ -120,6 +120,32 @@
   height: auto;
   display: block;
 }
+         .mgc-coin-pedestal {
+    display: flex;
+    justify-content: center;
+    margin: -2px auto -36px auto; 
+    position: relative;
+    z-index: 2;
+  }
+  .mgc-coin-holder {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #090a0f;
+    border: 0px solid #FFD338;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.85), 0 0 14px rgba(212, 175, 55, 0.35);
+    position: relative;
+  }
+  .mgc-raw-coin {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    filter: none;
+    transform: translate(0px, +0.1px) scale(1.08);
+  }
         p {
             font-size: 1.1rem;
             line-height: 1.65;
@@ -181,11 +207,14 @@
 
     
     <div class="photo-vault-frame">
-    
-        <img src="../images-MS/IMG_0304.webp" alt="District 9 2009" class="vault-photo">
-        
-    </div>
+    <img src="../images-MS/IMG_0304.webp" alt="District 9 2009" class="vault-photo">
+         </div>
 
+<div class="mgc-coin-pedestal">
+  <div class="mgc-coin-holder">
+    <img src="../images-MS/district9coin.JPG" alt="District 9 (2009) MGC Certified Gold Coin" class="mgc-raw-coin">
+  </div>
+</div>
     <h2>📜 THE TECHNICAL & PERFORMANCE DEFECTS LOGGED</h2>
     <p>
         Under the strict 5x magnifying lens, the Court logs two specific points of localized wear and surface friction on the cinematic alloy:
