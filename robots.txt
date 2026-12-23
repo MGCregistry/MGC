@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mgcregistry.github.io/MGC/sitemap.xml
+Sitemap: https://registry.moviegrading.org/sitemap.xml
